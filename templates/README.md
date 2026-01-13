@@ -2,9 +2,11 @@
 
 A simple Flask boilerplate with MVC architecture, JWT authentication, caching, and async tasks.
 
-## Setup
+## Setup Your Project
 
-### 1. Create Virtual Environment
+**Note:** If you already have a virtual environment activated (from installation step), you can skip creating a new one. Otherwise:
+
+### 1. Create Virtual Environment (if needed)
 
 ```bash
 python -m venv venv
